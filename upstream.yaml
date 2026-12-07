@@ -3,7 +3,7 @@ upstream:
   type: "monorepo"
   source: https://github.com/google-coral/coralnpu
   path: fpga/ip/i2c_master
-  commit: 2b04f44976f541e47eaedb79a6f5af1f269b0ab4
+  commit: a53eaab1f191544d3a7e5052b0aeb4722d29aaee
   extracted_at: "2026-04-01T05:12:35Z"
 import:
   rtl:
